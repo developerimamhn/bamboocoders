@@ -7,7 +7,7 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
 import Image from 'next/image';
-import image1 from './image/image1 (2).png';
+import image1 from './image/bb1c4666aa0d51cc745e41e7fe10a996.gif';
 
 
 const HeroPage = () => {
@@ -89,9 +89,9 @@ const HeroPage = () => {
     return (
         <div id="hero" ref={buttonRef} className='relative z-10'>
           <div className='relative z-[2] container mx-auto'>
-              <div className='pt-[80px] sm:pt-[81px] md:pt-[150px] xl:pt-[210px] 2xl:pt-[300px] w-full flex felx-center justify-start relative'>
-                <div className='flex flex-col items-center justify-start text-center'>
-                  <div className=''>
+              <div className='pt-[80px] sm:pt-[81px] md:pt-[81px] xl:pt-[150px] 2xl:pt-[200px] w-full flex felx-center justify-start relative'>
+                <div className='grid grid-cols-6 items-center justify-between text-center'>
+                  <div className='col-span-4'>
                     <h1 ref={textRef} className='tesfastaas text-[26px] sm:text-[40px] md:text-[48px] lg:text-[56px] xl:text-[64px] 2xl:text-[80px] !text-left'>
                       <span className='tesfastesnnpaper'>Custom</span> solutions that <br/>fuel business excellence.
                       </h1>
@@ -104,6 +104,14 @@ const HeroPage = () => {
                         Learn More
                       </button>
                       </ul>
+                  </div>
+                  <div className='col-span-2'>
+                    <Image 
+                      src={image1} 
+                      alt="Demo gif" 
+                      width={500} 
+                      height={500}
+                    />
                   </div>
                 </div>
             </div>

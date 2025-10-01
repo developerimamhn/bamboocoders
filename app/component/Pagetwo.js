@@ -141,14 +141,13 @@ const Pagetwo = () => {
   }, []);
     
     return (
-        <div ref={wrapperRef} id='Devolopers'  className=' relative py-[50px] md:py-[58px] lg:py-[80px] xl:py-[110px] 2xl:py-[140px]'>
+        <div ref={wrapperRef} id='Devolopers'  className='bg-[#252525] relative py-[50px] md:py-[58px] lg:py-[80px] xl:py-[110px] 2xl:py-[140px]'>
            <div className='container mx-auto'>
             <div className='sm:px-0 px-[24px]'>
               <span className='regulariteems text-[10px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[18px] px-[14px] sm:px-[15px] md:px-[16px] lg:px-[20px] xl:px-[24px] 2xl:px-[32px] py-1 sm:py-2 lg:py-3 border-[1px] border-[#d84a0e80] rounded-[90px]'>FEATURES</span>
               <h2 ref={titleRef} className='text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px] 2xl:text-[50px] snpergameaws pt-[11px] sm:pt-[12px] md:pt-[13px] lg:pt-[14px] xl:pt-[15px] 2xl:pt-[16px] pb-[24px] sm:pb-[32px] md:pb-[36px] lg:pb-[40px] xl:pb-[48px] 2xl:pb-[64px]'>Why Bamboo Coders is a Game Changer</h2>
               <div className='grid grid-cols-1 sm:grid-cols-3 gap-[13px] sm:gap-[14px] md:gap-[15px] lg:gap-[16px] xl:gap-[20px] 2xl:gap-[24px]'>
-                <div className='gridingbaddins relative flex justify-between flex-col' ref={gridItem1Ref}>
-
+                <div className='gridingbaddins bg-[#252525] relative flex justify-between flex-col' ref={gridItem1Ref}>
                   <svg className='w-2/3 mx-auto brightness-animation' viewBox="0 0 391 257" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_418_42538)">
 <path d="M193.157 220.682C193.157 220.682 108.595 127.152 82.9547 122.03C57.3142 116.909 44.5111 117.694 44.5111 117.694L18.8535 57.1615L32.5284 41.7979C32.5284 41.7979 46.2033 42.6514 51.3314 44.3585C56.4595 46.0655 113.253 82.9639 113.253 82.9639C113.253 82.9639 136.8 92.1565 145.346 109.227C153.893 126.298 182.098 157.025 179.534 159.586C176.97 162.147 193.157 220.682 193.157 220.682Z" fill="url(#paint0_linear_418_42538)"/>
@@ -243,25 +242,27 @@ const Pagetwo = () => {
 </defs>
                   </svg>
                   <div className='p-[13px] sm:p-[14px] md:p-[15px] lg:p-[16px] xl:p-[20px] 2xl:p-[24px]'>
-                  <h3 className='fashiondesinas pb-[8px] text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] xl:text-[20px] 2xl:text-[24px] pt-[24px] sm:pt-[32px] md:pt-[36px] lg:pt-[40px] xl:pt-[48px] 2xl:pt-[64px]'>Fastest Execution in DeFi</h3>
-                  <p className='nofaching text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] pb-[13px] sm:pb-[14px] md:pb-[15px] lg:pb-[16px] xl:pb-[20px] 2xl:pb-[24px] sm:pr-[20%]'>No backend delays. Snapper signs and sends transactions directly to the chain — no middlemen, no server queues.</p>
-                  <p className='fasterthes text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] '>→ 10x faster than web dashboards and Telegram bots.</p>
+                  <h3 className='fashiondesinas pb-[8px] text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] xl:text-[20px] 2xl:text-[24px] pt-[24px] sm:pt-[32px] md:pt-[36px] lg:pt-[40px] xl:pt-[48px] 2xl:pt-[64px]'>Fast & Future-Ready Solutions</h3>
+                  <p className='nofaching text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] pb-[13px] sm:pb-[14px] md:pb-[15px] lg:pb-[16px] xl:pb-[20px] 2xl:pb-[24px] sm:pr-[20%]'>At Bamboo Coders, we deliver software with speed and precision. No unnecessary delays, no bottlenecks — just clean, scalable, and future-proof solutions built for growth.</p>
+                  <p className='fasterthes text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] '>Faster execution, smoother delivery, and results that make a difference.</p>
                   </div>
                 </div>
-                <div className='gridingbaddins flex justify-between flex-col' ref={gridItem2Ref}>
+                <div className='gridingbaddins bg-[#252525] flex justify-between flex-col' ref={gridItem2Ref}>
                   <Image src={image990} alt="Snapper UI" className='w-full h-auto' />
                   <div className='p-[13px] sm:p-[14px] md:p-[15px] lg:p-[16px] xl:p-[20px] 2xl:p-[24px]'>
-                  <h3 className='fashiondesinas pb-[8px] text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] xl:text-[20px] 2xl:text-[24px] pt-[24px] sm:pt-[32px] md:pt-[36px] lg:pt-[40px] xl:pt-[48px] 2xl:pt-[64px]'>Use Snapper Anywhere</h3>
-                  <p className='nofaching text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] pb-[13px] sm:pb-[14px] md:pb-[15px] lg:pb-[16px] xl:pb-[20px] 2xl:pb-[24px] sm:pr-[20%]'>Snapper works as a floating UI overlay — use it on Dexscreener, Dextools, GeckoTerminal, or any other DeFi site.</p>
-                  <p className='fasterthes text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px]'>→ Your habits don’t change. Snapper adapts to you.</p>
+                  <h3 className='fashiondesinas pb-[8px] text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] xl:text-[20px] 2xl:text-[24px] pt-[24px] sm:pt-[32px] md:pt-[36px] lg:pt-[40px] xl:pt-[48px] 2xl:pt-[64px]'>Adaptable to Your Needs</h3>
+                  <p className='nofaching text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] pb-[13px] sm:pb-[14px] md:pb-[15px] lg:pb-[16px] xl:pb-[20px] 2xl:pb-[24px] sm:pr-[20%]'>Every business is unique. That’s why Bamboo Coders builds software that adapts to you — not the other way around. <br/> From startups to enterprises, our solutions integrate seamlessly with your workflow and goals.</p>
+                  <p className='fasterthes text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px]'>Your vision, our execution — anywhere, anytime.</p>
                   </div>
                 </div>
-                <div className='gridingbaddins flex justify-between flex-col' ref={gridItem3Ref}>
+                <div className='gridingbaddins bg-[#252525] flex justify-between flex-col' ref={gridItem3Ref}>
                   <Image src={image33} alt="Snapper UI" className='w-full h-auto' />
                   <div className='p-[13px] sm:p-[14px] md:p-[15px] lg:p-[16px] xl:p-[20px] 2xl:p-[24px]'>
-                  <h3 className='fashiondesinas pb-[8px] text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] xl:text-[20px] 2xl:text-[24px] pt-[24px] sm:pt-[32px] md:pt-[36px] lg:pt-[40px] xl:pt-[48px] 2xl:pt-[64px]'>The Safest Trading Bot Ever</h3>
-                  <p className='nofaching text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] pb-[13px] sm:pb-[14px] md:pb-[15px] lg:pb-[16px] xl:pb-[20px] 2xl:pb-[24px] sm:pr-[20%]'>Your wallet, your keys. Snapper never sees or stores your private keys — everything is encrypted and kept locally on your device.</p>
-                  <p className='fasterthes text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px]'>→ No risk of centralized leaks or exploits.</p>
+                  <h3 className='fashiondesinas pb-[8px] text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] xl:text-[20px] 2xl:text-[24px] pt-[24px] sm:pt-[32px] md:pt-[36px] lg:pt-[40px] xl:pt-[48px] 2xl:pt-[64px]'>Built on Trust & Security</h3>
+                  <p className='nofaching text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px] pb-[13px] sm:pb-[14px] md:pb-[15px] lg:pb-[16px] xl:pb-[20px] 2xl:pb-[24px] sm:pr-[20%]'>Your business deserves more than just code — it deserves peace of mind.
+                  At Bamboo Coders, we never compromise on security.
+                  Every project is handled with confidentiality, transparency, and reliability at its core.</p>
+                  <p className='fasterthes text-[9px] sm:text-[11px] md:text-[12px] lg:text-[13px] xl:text-[14px]'>With us, your ideas and data are always safe.</p>
                   </div>
                 </div>
               </div>

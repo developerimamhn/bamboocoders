@@ -6,9 +6,6 @@ import HeroPage from './HeroPage';
 import image1 from './image/image1 (2).png';
 import Image from 'next/image';
 import { gsap } from "gsap";    
-// import Pageone from "./Pageone";
-import LaserFlow from "./LaserFlow";
-
 
 const Header = () => {
     const svgRef = useRef(null);
@@ -74,8 +71,6 @@ const Header = () => {
     }, []);
     return (
         <div className='relative overflow-hidden sm:h-screen border-b-[1px] border-[#ffffff1a]'>
-            <LaserFlow/>
-
             <NavBar/>
             <HeroPage/>
             {/* <Pageone/> */}
