@@ -11,38 +11,39 @@ import Image from 'next/image';
 const faqs = [
   {
     id: 1,
-    question: "How does Snapper work?",
+    question: "How does Bamboo Coder work?",
     answer:
-      "Snapper is a browser extension that lets you trade on-chain directly from DeFi sites. No Telegram, no dashboards — just click, sign, and swap.",
+      "Bamboo Coder is a software solutions company that helps you build modern, scalable, and user-friendly web and mobile applications. From design to deployment, we handle the full development process.",
   },
   {
     id: 2,
-    question: "Why is Snapper safer than other trading bots?",
+    question: "Why choose Bamboo Coder over others?",
     answer:
-      "Staking is incredibly simple! Just link your wallet in the staking section, and then choose the amount you wish to stake.",
+      "We focus on clean code, performance, and long-term scalability. Our team follows best practices with technologies like React, Next.js, Node.js, and modern databases to deliver reliable and secure applications.",
   },
   {
     id: 3,
-    question: "What chains does Snapper support?",
+    question: "What services does Bamboo Coder provide?",
     answer:
-      "The presale will conclude once the target funding is reached or when we officially announce its end. Rest assured, you'll get all the latest updates and key information through our Telegram and X (formerly Twitter) channels. Don't wait too long - secure your place in this exciting project before it's too late!",
+      "We offer full-stack web development, mobile app development, UI/UX design, API integration, and cloud deployment. Whether it's a startup MVP or an enterprise solution, we’ve got you covered.",
   },
   {
     id: 4,
-    question: "Can I use Snapper on mobile?",
+    question: "Can Bamboo Coder help with ongoing projects?",
     answer:
-      "The launch will take place on Rydium, and you can track the progress and price on platforms like Dextool or Dexscreener. Be sure to follow along as the excitement builds - this is a launch you how not want to miss!",
+      "Yes! We can collaborate on your existing projects, optimize performance, add new features, or provide dedicated developer support as per your needs.",
   },
 ];
 
 
 
 
+
 const Pagesix = () => {
-    const [openFaq, setOpenFaq] = useState(faqs[0].id); // First item always open
+    const [openFaq, setOpenFaq] = useState(faqs[0].id);
 
   const toggleFaq = (id) => {
-    setOpenFaq((prev) => (prev === id ? null : id)); // Always keeps one open
+    setOpenFaq((prev) => (prev === id ? null : id));
   };
 
     useEffect(() => {
@@ -99,8 +100,6 @@ const Pagesix = () => {
         }, []);
     return (
         <div id='Community' className='section7 relative -mt-[1] sm:px-0 px-6 pb-[50px] md:pb-[58px] lg:pb-[80px] xl:pb-[110px] 2xl:pb-[140px] voerflow'>
-          {/* <div className=' w-full h-full absolute top-0 left-0 z-[-2]' ></div> */}
-          
             <div className='px-[24px] sm:px-0 container mx-auto pb-[32px] sm:pb-[36px] md:pb-[40px] lg:pb-[48px] xl:pb-[64px] 2xl:pb-[80px]'>
                 <div className='relative pb-[32px] sm:pb-[36px] md:pb-[40px] lg:pb-[48px] xl:pb-[64px] 2xl:pb-[73px]'>
                 </div>
@@ -109,14 +108,14 @@ const Pagesix = () => {
                     <div className='flex items-start jusitfy-start flex-col pb-6 sm:pb-0'>
                         <span className='regulariteems text-[10px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[18px] px-[14px] sm:px-[15px] md:px-[16px] 
                         lg:px-[20px] xl:px-[24px] 2xl:px-[32px] py-1 sm:py-2 lg:py-3 border-[1px] border-[#d84a0e80] rounded-[90px] inline-block text-left'>REFERRAL</span>
-                        <h2 className='howtobue text-[20px] sm:text-[24px] md:text-[32px] lg:text-[36px] xl:text-[40px] 2xl:text-[50px] pt-[11px] sm:pt-[12px] md:pt-[13px] lg:pt-[14px] xl:pt-[15px] 2xl:pt-[16px] !text-left'>Everything You Need to Know</h2>
+                        <h2 className='tesfastaas text-[26px] sm:text-[40px] md:text-[48px] lg:text-[56px] xl:text-[64px] 2xl:text-[80px] pt-[11px] sm:pt-[12px] md:pt-[13px] lg:pt-[14px] xl:pt-[15px] 2xl:pt-[16px] !text-left'>Everything You Need to Know</h2>
                     </div>
-                    <div className="w-full flex flex-col gap-[11px] sm:gap-[12px] md:gap-[13px] lg:gap-[14px] xl:gap-[15px] 2xl:gap-[16px]">
+                    <div className="w-full flex flex-col gap-[11px] sm:gap-[12px] md:gap-[13px] lg:gap-[14px] xl:gap-[15px] 2xl:gap-[16px] ">
 
                     {faqs.map((faq, index) => (
-                        <div key={faq.id} ref={(el) => (itemRefs.current[index] = el)}  className="benifitsepepe p-[13px] sm:p-[14px] md:p-[15px] lg:p-[16px] xl:p-[20px] 2xl:p-[24px] w-full border-b-[1px] border-[#1F1C29]">
-                        <div onClick={() => toggleFaq(faq.id)} className="flex items-center justify-between w-full cursor-pointer">
-                            <div className="whatisextass text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[20px]">
+                        <div key={faq.id} ref={(el) => (itemRefs.current[index] = el)}  className="benifitsepepe p-[13px] sm:p-[14px] md:p-[15px] lg:p-[16px] xl:p-[20px] 2xl:p-[24px] w-full border-b-[1px] border-[#252525]">
+                        <div onClick={() => toggleFaq(faq.id)} className="flex items-center justify-between w-full cursor-pointer ">
+                            <div className="thefirstfullty text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[20px]">
                             {faq.question}
                             </div>
                             <div  className="group cursor-pointer">
@@ -126,13 +125,13 @@ const Pagesix = () => {
                             <path d="M19.9201 8.94995L13.4001 15.47C12.6301 16.24 11.3701 16.24 10.6001 15.47L4.08008 8.94995" stroke="#B4B3B7" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
                             </div>
-                        </div>
-                        {openFaq === faq.id && (
-                            <p className="extasiscuting text-[11px] sm:text-[12px] md:text-[13px] lg:text-[14px] xl:text-[15px] 2xl:text-[16px] pt-[13px] sm:pt-[14px] md:pt-[15px] lg:pt-[16px] xl:pt-[20px] 2xl:pt-[24px] sm:w-[72%] ">
-                            {faq.answer}
-                            </p>
-                        )}
-                        </div>
+                            </div>
+                            {openFaq === faq.id && (
+                                <p className="thefirstfullty text-[11px] sm:text-[12px] md:text-[13px] lg:text-[14px] xl:text-[15px] 2xl:text-[16px] pt-[13px] sm:pt-[14px] md:pt-[15px] lg:pt-[16px] xl:pt-[20px] 2xl:pt-[24px] sm:w-[72%] !text-left">
+                                {faq.answer}
+                                </p>
+                            )}
+                            </div>
                     ))}
                     </div>
                     </div>

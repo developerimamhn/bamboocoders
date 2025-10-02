@@ -8,7 +8,7 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "github.githubassets.com",
+        hostname: "reactjs.org",
       },
     ],
   },

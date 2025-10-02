@@ -70,7 +70,7 @@ const Header = () => {
       );
     }, []);
     return (
-        <div className='relative overflow-hidden sm:h-screen border-b-[1px] border-[#ffffff1a]'>
+        <div className='relative overflow-hidden h-full sm:h-screen border-b-[1px] border-[#ffffff1a]'>
             <NavBar/>
             <HeroPage/>
             {/* <Pageone/> */}
